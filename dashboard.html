@@ -1,0 +1,170 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanay’s Tech Lab</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e0f7ff, #cce0ff);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px;
+    }
+
+    header {
+      width: 100%;
+      text-align: center;
+      padding: 30px 20px;
+      background-color: #f0faff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      border-radius: 12px;
+      margin-bottom: 40px;
+    }
+
+    header h1 {
+      font-size: 56px;
+      color: #2a5298;
+      font-weight: 700;
+    }
+
+    .homepage {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    .content {
+      flex: 1 1 400px;
+      padding-right: 20px;
+    }
+
+    .homepage h1 {
+      font-size: 42px;
+      color: #2a5298;
+      margin-bottom: 20px;
+    }
+
+    .homepage p {
+      font-size: 18px;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 16px;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      background-color: #2a5298;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #1e3c72;
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border: 2px solid #2a5298;
+      color: #2a5298;
+    }
+
+    .btn-outline:hover {
+      background-color: #2a5298;
+      color: white;
+    }
+
+    .image {
+      flex: 1 1 300px;
+      text-align: center;
+    }
+
+    .image img {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    @media (max-width: 768px) {
+      .homepage {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .content {
+        padding-right: 0;
+      }
+
+      .buttons {
+        justify-content: center;
+      }
+
+      header h1 {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Big Homepage Header -->
+  <header>
+    <h1>Tanay’s Tech Lab Homepage</h1>
+  </header>
+
+  <section class="homepage">
+    <div class="content">
+      <h1>Welcome to Tanay’s Tech Lab</h1>
+      <p>Explore the world of coding, scientific experiments, and creative projects. From HTML login forms to historical presentations, this site is your launchpad for innovation and discovery.</p>
+      <div class="buttons">
+        <a href="projects.html" class="btn" id="exploreBtn">Explore Projects</a>
+        <a href="get-started.html" class="btn btn-outline" id="getStartedBtn">Get Started</a>
+      </div>
+    </div>
+    <div class="image">
+      <img src="https://static.vecteezy.com/system/resources/previews/000/549/810/original/vector-abstract-technology-background-technology-digital-world-of-business-information-futuristic-blue-virtual-graphic-interface.jpg" alt="Tech Lab Illustration" />
+    </div>
+  </section>
+
+  <script>
+    // Add delay before redirecting
+    document.getElementById('exploreBtn').addEventListener('click', function (e) {
+      e.preventDefault();
+      setTimeout(() => {
+        window.location.href = "projects.html";
+      }, 800);
+    });
+
+    document.getElementById('getStartedBtn').addEventListener('click', function (e) {
+      e.preventDefault();
+      setTimeout(() => {
+        window.location.href = "get-started.html";
+      }, 800);
+    });
+  </script>
+
+</body>
+</html>
+

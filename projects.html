@@ -1,0 +1,98 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Projects</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #dbeeff, #f0f8ff);
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2a5298;
+      margin-bottom: 40px;
+      font-size: 36px;
+    }
+
+    .projects-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: scale(1.03);
+    }
+
+    .project-card h3 {
+      color: #2a5298;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      color: #555;
+      font-size: 15px;
+      margin-bottom: 16px;
+    }
+
+    .project-card a {
+      display: inline-block;
+      padding: 10px 16px;
+      background-color: #2a5298;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+      transition: background 0.3s ease;
+    }
+
+    .project-card a:hover {
+      background-color: #1e3c72;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My Projects</h1>
+
+  <div class="projects-container">
+    <div class="project-card">
+      <h3>Login Form with Validation</h3>
+      <p>A sleek login interface using HTML, CSS, and JavaScript with real-time validation and redirect logic.</p>
+      <a href="login interference.html">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Responsive Dashboard</h3>
+      <p>Interactive dashboard layout with navigation panel, cards, and responsive design for all devices.</p>
+      <a href="dashboard layout.html">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Science Experiment Log</h3>
+      <p>Documented observations and results from experiments with metals and nonmetals, styled for clarity.</p>
+      <a href="documented experiments.html">View Project</a>
+    </div>
+  </div>
+
+</body>
+</html>

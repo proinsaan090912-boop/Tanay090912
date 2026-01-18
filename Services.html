@@ -1,0 +1,108 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Tanay’s Tech Lab</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e0f7ff, #cce0ff);
+      min-height: 100vh;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .services-container {
+      background: white;
+      padding: 50px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    .services-container h1 {
+      font-size: 48px;
+      color: #2a5298;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .service-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .service-item {
+      background-color: #f0f8ff;
+      border-radius: 12px;
+      padding: 30px;
+      flex: 1 1 250px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .service-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .service-item h3 {
+      font-size: 22px;
+      color: #2a5298;
+      margin-bottom: 10px;
+    }
+
+    .service-item p {
+      font-size: 16px;
+      color: #333;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 768px) {
+      .service-list {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .services-container h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="services-container">
+    <h1>Our Services</h1>
+    <div class="service-list">
+      <div class="service-item">
+        <h3>Web Development</h3>
+        <p>Custom websites, login forms, dashboards, and interactive layouts using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="service-item">
+        <h3>UI/UX Design</h3>
+        <p>Visually engaging designs focused on clarity, aesthetics, and user experience across devices.</p>
+      </div>
+      <div class="service-item">
+        <h3>Creative Documentation</h3>
+        <p>Campaigns, presentations, and articles crafted with precision and visual storytelling tools like Canva.</p>
+      </div>
+      <div class="service-item">
+        <h3>Study Strategy Support</h3>
+        <p>Actionable advice and tools to help students organize, focus, and master their syllabus efficiently.</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
